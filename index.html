@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BBLozZen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container" id="intro">
+        <h1>BBLozZen</h1>
+        <p>Welcome... Click continue to enter.</p>
+        <button onclick="startPrank()">Continue</button>
+    </div>
+
+    <div class="prank" id="prankContent">
+        <img src="assets/prank.jpg" alt="Prank Image" class="prank-image">
+    </div>
+
+    <audio id="screamSound" src="assets/scream.mp3"></audio>
+
+    <script>
+        function startPrank() {
+            document.getElementById("intro").style.display = "none";
+            document.getElementById("prankContent").style.display = "flex";
+
+            const audio = document.getElementById("screamSound");
+            audio.volume = 1.0;
+            audio.play();
+        }
+    </script>
+
+</body>
+</html>

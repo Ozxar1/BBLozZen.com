@@ -1,0 +1,35 @@
+:root{--bg:#0b1020;--accent:#7bd389;--text:#dfe7ef}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Arial,Helvetica,sans-serif;background:linear-gradient(180deg,var(--bg),#071021);color:var(--text);min-height:100vh;display:flex;align-items:center;justify-content:center}
+.center{max-width:720px;padding:2rem;text-align:center}
+.hero{max-width:100%;height:auto;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.5);margin:1rem 0}
+h1{margin:0 0 .5rem 0;color:var(--accent)}
+audio{margin-top:.5rem}
+
+/* Prank overlay and button */
+button#prankBtn{
+	margin-top:1rem;
+	padding:.6rem 1rem;
+	border-radius:8px;
+	border:none;
+	background:var(--accent);
+	color:#071021;
+	cursor:pointer;
+	font-weight:600;
+}
+
+button#prankBtn:focus{outline:3px solid rgba(123,211,137,.25);outline-offset:3px}
+
+.prank{
+	display:none;
+	position:fixed;
+	inset:0;
+	align-items:center;
+	justify-content:center;
+	background:rgba(0,0,0,.95);
+	z-index:9999;
+}
+
+.prank.show{display:flex}
+
+.prank-image{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px}
